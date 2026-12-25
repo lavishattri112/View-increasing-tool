@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube 50 Tab Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>▶ YouTube Tab Manager</h1>
+      <p>Manage up to 50 YouTube video links</p>
+    </header>
+
+    <div class="card">
+      <h2>Add YouTube URL</h2>
+
+      <input
+        type="url"
+        id="youtubeURL"
+        placeholder="Paste YouTube URL here..."
+      >
+
+      <button id="addBtn">+ Add Video</button>
+
+      <p id="message"></p>
+    </div>
+
+    <div class="stats">
+      <h3>My Videos</h3>
+      <span id="counter">0 / 50</span>
+    </div>
+
+    <div id="videoList"></div>
+
+    <button id="clearBtn" class="clear">
+      Clear All Videos
+    </button>
+
+    <footer>
+      Made with HTML, CSS & JavaScript
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
